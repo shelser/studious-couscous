@@ -4,6 +4,13 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 
 import './index.scss';
+import { slidersInit } from './modules/slider';
+
+slidersInit('.about__slider', {
+    pagination: {
+        el: '.about__slider-pagination',
+    }
+})
 
 const videoBG = document.querySelector('.video-bg');
 
